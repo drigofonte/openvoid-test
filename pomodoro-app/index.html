@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pomodoro Timer</title>
+  </head>
+  <body>
+    <div id="app">
+      <div class="container">
+        <h1 class="title">Pomodoro Timer</h1>
+
+        <div class="tabs">
+          <button class="tab active" data-mode="pomodoro">Pomodoro</button>
+          <button class="tab" data-mode="short-break">Short Break</button>
+          <button class="tab" data-mode="long-break">Long Break</button>
+        </div>
+
+        <div class="timer-wrapper">
+          <svg class="progress-ring" viewBox="0 0 120 120">
+            <circle class="progress-ring__bg" cx="60" cy="60" r="54" />
+            <circle class="progress-ring__fill" id="progress-circle" cx="60" cy="60" r="54" />
+          </svg>
+          <div class="timer-display">
+            <span id="minutes">25</span>
+            <span class="colon">:</span>
+            <span id="seconds">00</span>
+          </div>
+        </div>
+
+        <div class="controls">
+          <button id="start-btn" class="btn btn-primary">Start</button>
+          <button id="reset-btn" class="btn btn-secondary">Reset</button>
+        </div>
+
+        <div class="session-info">
+          <span id="session-count">0</span> pomodoros completed
+        </div>
+
+        <div class="settings">
+          <h2>Settings</h2>
+          <div class="settings-grid">
+            <div class="setting-item">
+              <label for="pomodoro-time">Pomodoro (min)</label>
+              <input type="number" id="pomodoro-time" value="25" min="1" max="60" />
+            </div>
+            <div class="setting-item">
+              <label for="short-break-time">Short Break (min)</label>
+              <input type="number" id="short-break-time" value="5" min="1" max="30" />
+            </div>
+            <div class="setting-item">
+              <label for="long-break-time">Long Break (min)</label>
+              <input type="number" id="long-break-time" value="15" min="1" max="60" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
