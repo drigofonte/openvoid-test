@@ -1,0 +1,166 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #1a1a2e;
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+  padding: 2.5rem 2rem;
+  border-radius: 2rem;
+  background: #16213e;
+  box-shadow: 0 8px 48px rgba(0,0,0,0.5);
+  min-width: 360px;
+  transition: background 0.4s;
+}
+
+.app--shortBreak  { background: #0f3460; }
+.app--longBreak   { background: #162447; }
+
+.app__title {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #e0e0e0;
+  letter-spacing: 0.04em;
+}
+
+/* Mode tabs */
+.mode-tabs {
+  display: flex;
+  gap: 0.5rem;
+  background: rgba(255,255,255,0.05);
+  border-radius: 2rem;
+  padding: 0.3rem;
+}
+
+.mode-tab {
+  background: none;
+  border: none;
+  color: #aaa;
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding: 0.45rem 1rem;
+  border-radius: 2rem;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+
+.mode-tab:hover { color: #fff; }
+
+.mode-tab--active {
+  background: rgba(255,255,255,0.15);
+  color: #fff;
+}
+
+/* Ring */
+.timer-ring {
+  position: relative;
+  width: 220px;
+  height: 220px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ring-svg {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  transform: rotate(-90deg);
+}
+
+.ring-bg {
+  fill: none;
+  stroke: rgba(255,255,255,0.08);
+  stroke-width: 10;
+}
+
+.ring-fill {
+  fill: none;
+  stroke: #e94560;
+  stroke-width: 10;
+  stroke-linecap: round;
+  transition: stroke-dashoffset 0.8s linear;
+}
+
+.app--shortBreak .ring-fill { stroke: #00b4d8; }
+.app--longBreak  .ring-fill { stroke: #48cae4; }
+
+.timer-display {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25rem;
+  z-index: 1;
+}
+
+.timer-time {
+  font-size: 3.5rem;
+  font-weight: 700;
+  color: #fff;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.02em;
+}
+
+.timer-label {
+  font-size: 0.8rem;
+  color: #aaa;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+/* Controls */
+.controls {
+  display: flex;
+  gap: 1rem;
+}
+
+.btn {
+  border: none;
+  border-radius: 2rem;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.1s, opacity 0.2s;
+  padding: 0.75rem 2rem;
+}
+
+.btn:active { transform: scale(0.96); }
+
+.btn--primary {
+  background: #e94560;
+  color: #fff;
+  min-width: 110px;
+}
+
+.app--shortBreak .btn--primary { background: #00b4d8; }
+.app--longBreak  .btn--primary { background: #48cae4; }
+
+.btn--secondary {
+  background: rgba(255,255,255,0.08);
+  color: #ccc;
+}
+
+.btn--secondary:hover { background: rgba(255,255,255,0.15); }
+
+/* Sessions */
+.sessions {
+  font-size: 0.9rem;
+  color: #888;
+}
+
+.sessions strong {
+  color: #e0e0e0;
+}
