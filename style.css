@@ -1,0 +1,174 @@
+/* ── Reset & base ── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --pomodoro:  #e74c3c;
+  --short:     #27ae60;
+  --long:      #2980b9;
+  --bg:        #1a1a2e;
+  --card:      #16213e;
+  --text:      #eaeaea;
+  --muted:     #8892a4;
+  --accent:    var(--pomodoro);
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ── Card ── */
+.app {
+  background: var(--card);
+  border-radius: 24px;
+  padding: 2.5rem 2rem 2rem;
+  width: min(420px, 95vw);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+  box-shadow: 0 20px 60px rgba(0,0,0,.5);
+}
+
+h1 {
+  font-size: 1.4rem;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--accent);
+  transition: color .4s;
+}
+
+/* ── Mode tabs ── */
+.mode-tabs {
+  display: flex;
+  gap: .5rem;
+  background: rgba(255,255,255,.05);
+  padding: .35rem;
+  border-radius: 12px;
+}
+
+.tab {
+  background: transparent;
+  border: none;
+  color: var(--muted);
+  font-size: .85rem;
+  padding: .45rem .9rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background .2s, color .2s;
+}
+
+.tab.active {
+  background: var(--accent);
+  color: #fff;
+  font-weight: 600;
+}
+
+/* ── Ring timer ── */
+.timer-ring {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ring-bg {
+  fill: none;
+  stroke: rgba(255,255,255,.07);
+  stroke-width: 10;
+}
+
+.ring-progress {
+  fill: none;
+  stroke: var(--accent);
+  stroke-width: 10;
+  stroke-linecap: round;
+  stroke-dasharray: 565.49;   /* 2π × 90 */
+  stroke-dashoffset: 0;
+  transform: rotate(-90deg);
+  transform-origin: 50% 50%;
+  transition: stroke-dashoffset .6s ease, stroke .4s;
+}
+
+.timer-display {
+  position: absolute;
+  font-size: 3.2rem;
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
+  letter-spacing: .02em;
+}
+
+/* ── Controls ── */
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+}
+
+.btn-primary {
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  padding: .75rem 2.8rem;
+  border-radius: 50px;
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: .06em;
+  cursor: pointer;
+  transition: background .3s, transform .1s, box-shadow .3s;
+  box-shadow: 0 4px 20px rgba(0,0,0,.3);
+}
+
+.btn-primary:hover  { filter: brightness(1.15); }
+.btn-primary:active { transform: scale(.96); }
+
+.btn-icon {
+  background: rgba(255,255,255,.08);
+  border: none;
+  color: var(--muted);
+  width: 44px; height: 44px;
+  border-radius: 50%;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: background .2s, color .2s;
+  display: flex; align-items: center; justify-content: center;
+}
+
+.btn-icon:hover { background: rgba(255,255,255,.16); color: var(--text); }
+
+/* ── Session info ── */
+.session-info {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  font-size: .85rem;
+  color: var(--muted);
+}
+
+.dots {
+  display: flex;
+  gap: .35rem;
+}
+
+.dot {
+  width: 10px; height: 10px;
+  border-radius: 50%;
+  background: rgba(255,255,255,.15);
+  transition: background .3s;
+}
+
+.dot.done { background: var(--accent); }
+
+/* ── Notification flash ── */
+@keyframes flash {
+  0%   { opacity: 1; }
+  50%  { opacity: .3; }
+  100% { opacity: 1; }
+}
+
+.flash { animation: flash .5s ease 3; }
