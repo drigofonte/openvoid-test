@@ -1,0 +1,176 @@
+/* ── Reset & base ─────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  background: #f5f3ef;
+  color: #2c2c2c;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ── Layout ───────────────────────────────────── */
+.app {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 28px;
+  padding: 48px 40px;
+  background: #ffffff;
+  border-radius: 24px;
+  box-shadow: 0 4px 32px rgba(0,0,0,0.08);
+  min-width: 340px;
+}
+
+/* ── Title ────────────────────────────────────── */
+.title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: #1a1a1a;
+}
+
+/* ── Mode tabs ────────────────────────────────── */
+.mode-tabs {
+  display: flex;
+  gap: 8px;
+  background: #f0ece6;
+  border-radius: 12px;
+  padding: 4px;
+}
+
+.mode-btn {
+  border: none;
+  background: transparent;
+  padding: 8px 16px;
+  border-radius: 9px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  color: #666;
+  transition: background 0.2s, color 0.2s;
+}
+
+.mode-btn.active {
+  background: #ffffff;
+  color: var(--accent, #e74c3c);
+  box-shadow: 0 1px 6px rgba(0,0,0,0.1);
+}
+
+.mode-btn:hover:not(.active) {
+  color: #333;
+}
+
+/* ── Timer ring ───────────────────────────────── */
+.timer-wrapper {
+  position: relative;
+  width: 260px;
+  height: 260px;
+}
+
+.ring {
+  width: 100%;
+  height: 100%;
+}
+
+.timer-display {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+}
+
+.time {
+  font-size: 3.4rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: #1a1a1a;
+  font-variant-numeric: tabular-nums;
+}
+
+.mode-label {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: #999;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+/* ── Controls ─────────────────────────────────── */
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.ctrl-btn {
+  border: none;
+  cursor: pointer;
+  border-radius: 50px;
+  font-weight: 700;
+  transition: transform 0.1s, box-shadow 0.15s;
+}
+
+.ctrl-btn:active { transform: scale(0.95); }
+
+.ctrl-btn.primary {
+  background: var(--accent, #e74c3c);
+  color: #fff;
+  padding: 14px 44px;
+  font-size: 1rem;
+  box-shadow: 0 4px 16px color-mix(in srgb, var(--accent, #e74c3c) 35%, transparent);
+}
+
+.ctrl-btn.primary:hover {
+  box-shadow: 0 6px 20px color-mix(in srgb, var(--accent, #e74c3c) 50%, transparent);
+}
+
+.ctrl-btn.secondary {
+  background: #f0ece6;
+  color: #555;
+  width: 46px;
+  height: 46px;
+  font-size: 1.1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ctrl-btn.secondary:hover { background: #e5e0d8; }
+
+/* ── Sessions ─────────────────────────────────── */
+.sessions {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.sessions-label {
+  font-size: 0.78rem;
+  color: #aaa;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.dots {
+  display: flex;
+  gap: 8px;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #e0dbd3;
+  transition: background 0.3s;
+}
+
+.dot.filled {
+  background: #e74c3c;
+}
