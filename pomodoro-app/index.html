@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pomodoro Timer</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <div class="layout">
+
+      <!-- ── Timer panel ── -->
+      <div class="app">
+        <h1 class="title">Pomodoro Timer</h1>
+
+        <div class="tabs">
+          <button class="tab active" data-mode="pomodoro">Pomodoro</button>
+          <button class="tab" data-mode="short">Short Break</button>
+          <button class="tab" data-mode="long">Long Break</button>
+        </div>
+
+        <div class="timer-card">
+          <svg class="progress-ring" viewBox="0 0 220 220">
+            <circle class="progress-ring__bg" cx="110" cy="110" r="96" />
+            <circle class="progress-ring__fill" id="progressCircle" cx="110" cy="110" r="96" />
+          </svg>
+          <div class="timer-display">
+            <span id="minutes">25</span>:<span id="seconds">00</span>
+          </div>
+        </div>
+
+        <!-- Session metadata -->
+        <div class="session-meta">
+          <input
+            class="meta-input"
+            id="sessionTitle"
+            type="text"
+            placeholder="Session title (optional)"
+            maxlength="60"
+          />
+          <textarea
+            class="meta-input meta-textarea"
+            id="sessionDesc"
+            placeholder="What are you working on? (optional)"
+            maxlength="280"
+            rows="2"
+          ></textarea>
+        </div>
+
+        <div class="controls">
+          <button class="btn btn-secondary" id="resetBtn" title="Reset">&#8635;</button>
+          <button class="btn btn-primary" id="startBtn">Start</button>
+          <button class="btn btn-secondary" id="skipBtn" title="Skip">&#8677;</button>
+        </div>
+
+        <div class="session-info">
+          <span id="sessionLabel">Session 1 of 4</span>
+          <div class="dots" id="dots"></div>
+        </div>
+      </div>
+
+      <!-- ── Session log panel ── -->
+      <div class="log-panel">
+        <div class="log-header">
+          <h2 class="log-title">Session Log</h2>
+          <span class="log-count" id="logCount">0 sessions</span>
+        </div>
+        <ul class="log-list" id="logList">
+          <li class="log-empty" id="logEmpty">No sessions recorded yet.</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>
