@@ -1,0 +1,101 @@
+/* ============================================================
+   Zurich Design System — CSS Custom Properties (ZDS tokens)
+   ============================================================ */
+
+:root {
+  /* ── Font families ─────────────────────────────────────────── */
+  --z-sans: 'Inter', 'ZurichSans', ui-sans-serif, system-ui, sans-serif;
+  --z-ogg: Georgia, 'Times New Roman', serif;
+
+  /* ── Typography scale ──────────────────────────────────────── */
+  /* Headings */
+  --zf-h-56: 300 3.5rem/1.1 var(--z-sans);
+  --zf-h-48: 300 3rem/1.1 var(--z-sans);
+  --zf-h-40: 300 2.5rem/1.15 var(--z-sans);
+  --zf-h-32: 300 2rem/1.2 var(--z-sans);
+  --zf-h-24: 300 1.5rem/1.25 var(--z-sans);
+  --zf-h-20: 500 1.25rem/1.3 var(--z-sans);
+
+  /* Responsive heading aliases */
+  --zf-ht-1: var(--zf-h-48);
+  --zf-ht-2: var(--zf-h-40);
+  --zf-ht-3: var(--zf-h-32);
+  --zf-ht-4: var(--zf-h-24);
+  --zf-ht-5: var(--zf-h-20);
+
+  /* Body */
+  --zf-body-18:       400 1.125rem/1.6 var(--z-sans);
+  --zf-body-18--300:  300 1.125rem/1.6 var(--z-sans);
+  --zf-body-18--500:  500 1.125rem/1.6 var(--z-sans);
+  --zf-body-18--600:  600 1.125rem/1.6 var(--z-sans);
+  --zf-body-18--700:  700 1.125rem/1.6 var(--z-sans);
+
+  --zf-body-16:       400 1rem/1.6 var(--z-sans);
+  --zf-body-16--300:  300 1rem/1.6 var(--z-sans);
+  --zf-body-16--500:  500 1rem/1.6 var(--z-sans);
+  --zf-body-16--600:  600 1rem/1.6 var(--z-sans);
+  --zf-body-16--700:  700 1rem/1.6 var(--z-sans);
+
+  --zf-body-14:       400 0.875rem/1.6 var(--z-sans);
+  --zf-body-14--300:  300 0.875rem/1.6 var(--z-sans);
+  --zf-body-14--500:  500 0.875rem/1.6 var(--z-sans);
+  --zf-body-14--600:  600 0.875rem/1.6 var(--z-sans);
+  --zf-body-14--700:  700 0.875rem/1.6 var(--z-sans);
+
+  /* Captions */
+  --zf-capt-14:       400 0.875rem/1.4 var(--z-sans);
+  --zf-capt-12:       400 0.75rem/1.4 var(--z-sans);
+  --zf-capt-10:       400 0.625rem/1.4 var(--z-sans);
+
+  /* ── Colors — Brand ────────────────────────────────────────── */
+  --zc-blue-zurich:     #0F5FDC;
+  --zc-blue-zurich-90:  #1a6de0;
+  --zc-blue-dark:       #04093C;
+  --zc-blue-mid:        #1B2E6B;
+  --zc-blue-light:      #D0E2FF;
+  --zc-blue-100:        #EEF4FF;
+
+  /* ── Colors — Semantic ─────────────────────────────────────── */
+  --zc-moss-aaa:   #1A5C3C;
+  --zc-moss-100:   #E6F6ED;
+  --zc-moss-200:   #C3EDD5;
+  --zc-moss-600:   #2E9E67;
+
+  --zc-peach-aaa:  #9C2B00;
+  --zc-peach-100:  #FFF0EB;
+  --zc-peach-200:  #FFCFBA;
+  --zc-peach-600:  #E84E0F;
+
+  --zc-amber-aaa:  #7A4C00;
+  --zc-amber-100:  #FFF8E6;
+  --zc-amber-200:  #FFE8A0;
+  --zc-amber-600:  #D48C00;
+
+  --zc-dove-light: #D9DEE8;
+  --zc-dove-mid:   #B0BAC9;
+
+  /* ── Neutrals (grays) ──────────────────────────────────────── */
+  --zg-white:        #FFFFFF;
+  --zg-white-zurich: #F5F7FA;
+  --zg-1:            #1A1A2E;
+  --zg-2:            #3D4057;
+  --zg-3:            #6B6F89;
+  --zg-4:            #9498B0;
+  --zg-5:            #C5C8D6;
+  --zg-6:            #E8EAF0;
+
+  /* ── Spacing scale ─────────────────────────────────────────── */
+  --zs-25:  0.25rem;   /*  4px */
+  --zs-50:  0.5rem;    /*  8px */
+  --zs-75:  0.75rem;   /* 12px */
+  --zs-100: 1rem;      /* 16px */
+  --zs-150: 1.5rem;    /* 24px */
+  --zs-200: 2rem;      /* 32px */
+  --zs-300: 3rem;      /* 48px */
+  --zs-400: 4rem;      /* 64px */
+
+  /* ── Shadows ───────────────────────────────────────────────── */
+  --zsh-card:    0 2px 8px rgba(4, 9, 60, 0.08), 0 0 1px rgba(4, 9, 60, 0.06);
+  --zsh-modal:   0 8px 32px rgba(4, 9, 60, 0.16), 0 0 1px rgba(4, 9, 60, 0.08);
+  --zsh-raised:  0 4px 16px rgba(4, 9, 60, 0.12), 0 0 1px rgba(4, 9, 60, 0.06);
+}

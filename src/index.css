@@ -1,0 +1,95 @@
+@import './tokens.css';
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  font: var(--zf-body-16);
+  color: var(--zc-blue-dark);
+  background: var(--zg-white-zurich);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ── ZDS Button component replica ─────────────────────────────── */
+.z-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--zs-50);
+  border: none;
+  border-radius: 100px;
+  cursor: pointer;
+  font: var(--zf-body-16--600);
+  padding: 0.75rem var(--zs-150);
+  transition: background 0.15s ease, color 0.15s ease, box-shadow 0.15s ease, transform 0.1s ease;
+  text-decoration: none;
+  white-space: nowrap;
+  user-select: none;
+  outline-offset: 3px;
+
+  /* CSS custom props for variant overrides */
+  background: var(--z-button--bg, var(--zc-blue-zurich));
+  color: var(--z-button--color, var(--zg-white));
+}
+
+.z-btn:hover:not(:disabled) {
+  background: var(--z-button--bg-hover, var(--zc-blue-zurich-90));
+  transform: translateY(-1px);
+  box-shadow: var(--zsh-raised);
+}
+
+.z-btn:active:not(:disabled) {
+  transform: translateY(0);
+  box-shadow: none;
+}
+
+.z-btn:focus-visible {
+  outline: 2px solid var(--zc-blue-zurich);
+}
+
+.z-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+/* Variants */
+.z-btn--secondary {
+  --z-button--bg: var(--zg-white);
+  --z-button--color: var(--zc-blue-zurich);
+  --z-button--bg-hover: var(--zc-blue-100);
+  border: 1.5px solid var(--zc-blue-zurich);
+}
+
+.z-btn--negative {
+  --z-button--bg: var(--zc-peach-600);
+  --z-button--bg-hover: #c2400c;
+}
+
+.z-btn--positive {
+  --z-button--bg: var(--zc-moss-600);
+  --z-button--bg-hover: #27895a;
+}
+
+/* Sizes */
+.z-btn--s  { padding: 0.5rem var(--zs-100); font: var(--zf-body-14--600); }
+.z-btn--xs { padding: 0.375rem var(--zs-75); font: var(--zf-capt-12); border-radius: 100px; }
+.z-btn--l  { padding: 1rem var(--zs-200); font: var(--zf-body-18--600); }
+
+/* Icon-only / round */
+.z-btn--round {
+  border-radius: 50%;
+  padding: 0.75rem;
+  width: 2.75rem;
+  height: 2.75rem;
+}
+
+/* Wide */
+.z-btn--wide { width: 100%; }
