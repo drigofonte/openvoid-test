@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pomodoro Timer</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <h1 class="title">Pomodoro Timer</h1>
+
+      <div class="mode-tabs">
+        <button class="tab active" data-mode="pomodoro">Pomodoro</button>
+        <button class="tab" data-mode="short">Short Break</button>
+        <button class="tab" data-mode="long">Long Break</button>
+      </div>
+
+      <div class="timer-card">
+        <div class="progress-ring-wrapper">
+          <svg class="progress-ring" viewBox="0 0 200 200">
+            <circle class="ring-bg" cx="100" cy="100" r="88" />
+            <circle class="ring-fg" id="ring" cx="100" cy="100" r="88" />
+          </svg>
+          <div class="timer-display" id="timerDisplay">25:00</div>
+        </div>
+      </div>
+
+      <div class="controls">
+        <button class="btn-control" id="startBtn">Start</button>
+        <button class="btn-control btn-secondary" id="resetBtn">Reset</button>
+      </div>
+
+      <div class="session-info">
+        <div class="session-dots" id="sessionDots">
+          <span class="dot active"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+        </div>
+        <span class="session-label">Session <span id="sessionCount">1</span> of 4</span>
+      </div>
+
+      <p class="kbd-hint"><kbd>Space</kbd> start/pause &nbsp; <kbd>R</kbd> reset</p>
+
+      <div class="settings">
+        <h2>Settings</h2>
+        <div class="setting-row">
+          <label for="pomodoroInput">Pomodoro (min)</label>
+          <input type="number" id="pomodoroInput" value="25" min="1" max="99" />
+        </div>
+        <div class="setting-row">
+          <label for="shortInput">Short Break (min)</label>
+          <input type="number" id="shortInput" value="5" min="1" max="99" />
+        </div>
+        <div class="setting-row">
+          <label for="longInput">Long Break (min)</label>
+          <input type="number" id="longInput" value="15" min="1" max="99" />
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>
