@@ -1,0 +1,11 @@
+/* Global resets — all visual theming lives in App.css */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
