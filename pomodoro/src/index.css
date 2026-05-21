@@ -1,0 +1,144 @@
+/* ZDS Design Tokens — replicated for standalone use */
+:root {
+  /* Core ZDS blues */
+  --zc-blue-zurich: #003399;
+  --zc-blue-zurich-90: #1a47a3;
+  --zc-blue-dark: #001e5a;
+  --zc-blue-mid: #0044cc;
+  --zc-blue-light: #e5eaf5;
+  --zc-blue-xlight: #f0f4ff;
+
+  /* Mode palette — all blue-derived, tonal variation per mode */
+  /* Focus: full Zurich blue */
+  --mode-focus-primary:   #003399;
+  --mode-focus-hover:     #1a47a3;
+  --mode-focus-track:     #dce4f5;
+  --mode-focus-bg:        linear-gradient(145deg, #f0f4ff 0%, #e8eefa 100%);
+
+  /* Short break: lighter sky blue */
+  --mode-short-primary:   #0077cc;
+  --mode-short-hover:     #0066b3;
+  --mode-short-track:     #d6eaf8;
+  --mode-short-bg:        linear-gradient(145deg, #eef6fd 0%, #e3f1fb 100%);
+
+  /* Long break: deep navy */
+  --mode-long-primary:    #001e5a;
+  --mode-long-hover:      #001240;
+  --mode-long-track:      #cdd5e8;
+  --mode-long-bg:         linear-gradient(145deg, #e8ecf5 0%, #dde3f0 100%);
+
+  /* Greys */
+  --zc-dove-light: #d6dbe8;
+  --zg-white: #ffffff;
+  --zg-white-zurich: #f5f7fb;
+  --zg-1: #1a1a2e;
+  --zg-2: #4a4a6a;
+  --zg-3: #8080a0;
+  --zg-4: #b0b0c8;
+  --zo-black: rgba(0, 0, 0, 0.5);
+
+  /* Typography */
+  --z-sans: 'Inter', 'Segoe UI', system-ui, sans-serif;
+  --zf-h-32: 300 32px/1.2 var(--z-sans);
+  --zf-h-24: 400 24px/1.3 var(--z-sans);
+  --zf-body-18: 400 18px/1.5 var(--z-sans);
+  --zf-body-16: 400 16px/1.5 var(--z-sans);
+  --zf-body-14: 400 14px/1.5 var(--z-sans);
+  --zf-body-16--600: 600 16px/1.5 var(--z-sans);
+  --zf-body-14--600: 600 14px/1.5 var(--z-sans);
+  --zf-capt-12: 400 12px/1.4 var(--z-sans);
+  --zf-capt-10: 400 10px/1.4 var(--z-sans);
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font: var(--zf-body-16);
+  color: var(--zg-1);
+  background: var(--zg-white-zurich);
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ── Button hover/focus states via CSS (not inline JS) ─────────────────── */
+
+.btn-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease, transform 0.1s ease;
+}
+
+.btn-icon:focus-visible {
+  outline: 2px solid var(--zc-blue-zurich);
+  outline-offset: 2px;
+}
+
+.btn-secondary {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid var(--zc-dove-light);
+  background: var(--zg-white);
+  color: var(--zg-2);
+}
+
+.btn-secondary:hover {
+  background: var(--zg-white-zurich);
+  color: var(--zg-1);
+}
+
+.btn-primary {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  border: none;
+  color: var(--zg-white);
+  box-shadow: 0 4px 20px rgba(0, 51, 153, 0.35);
+}
+
+/* Per-mode primary button colours */
+[data-mode="work"]        .btn-primary { background: var(--mode-focus-primary); }
+[data-mode="work"]        .btn-primary:hover { background: var(--mode-focus-hover); }
+[data-mode="short-break"] .btn-primary { background: var(--mode-short-primary); }
+[data-mode="short-break"] .btn-primary:hover { background: var(--mode-short-hover); }
+[data-mode="long-break"]  .btn-primary { background: var(--mode-long-primary); }
+[data-mode="long-break"]  .btn-primary:hover { background: var(--mode-long-hover); }
+
+/* Mode selector tab active states */
+[data-mode="work"]        .mode-tab[aria-selected="true"] { background: var(--mode-focus-primary); color: white; }
+[data-mode="short-break"] .mode-tab[aria-selected="true"] { background: var(--mode-short-primary); color: white; }
+[data-mode="long-break"]  .mode-tab[aria-selected="true"] { background: var(--mode-long-primary); color: white; }
+
+.mode-tab {
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--zg-2);
+  font: var(--zf-body-14--600);
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease;
+  white-space: nowrap;
+}
+
+.mode-tab:hover:not([aria-selected="true"]) {
+  background: var(--zg-white-zurich);
+  color: var(--zg-1);
+}
+
+.mode-tab:focus-visible {
+  outline: 2px solid var(--zc-blue-zurich);
+  outline-offset: 2px;
+}
