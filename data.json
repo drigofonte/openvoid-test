@@ -1,0 +1,22 @@
+{
+  "pages": [
+    {
+      "id": "welcome",
+      "title": "Welcome to NoteFlow",
+      "content": "# Welcome to NoteFlow\n\nThis is your Notion-style note app. Here's what you can do:\n\n## Features\n\n- **Markdown support** — write in markdown, see it rendered\n- **Slash commands** — type `/` to insert headings, code blocks, quotes, and more\n- **Sharing** — generate a read-only share link for any page\n- **Multiple pages** — use the sidebar to create and manage pages\n\n## Slash Commands\n\nType `/` anywhere in the editor to open the command palette:\n\n- `/h1` — Heading 1\n- `/h2` — Heading 2\n- `/h3` — Heading 3\n- `/code` — Code block\n- `/quote` — Blockquote\n- `/bullet` — Bullet list\n- `/numbered` — Numbered list\n- `/divider` — Horizontal rule\n\n## Tips\n\n> Use **bold**, *italic*, and `inline code` for emphasis.\n\nHappy writing! ✨",
+      "shareId": "7644723b-ad02-4b1b-b2aa-afdedca10e80",
+      "shareEnabled": true,
+      "createdAt": "2026-05-27T00:42:31.887Z",
+      "updatedAt": "2026-05-27T00:43:54.076Z"
+    },
+    {
+      "id": "56de8666-148f-4210-a393-05c074ab7c70",
+      "title": "Untitled",
+      "content": "",
+      "shareId": null,
+      "shareEnabled": false,
+      "createdAt": "2026-05-27T00:43:56.089Z",
+      "updatedAt": "2026-05-27T00:43:56.089Z"
+    }
+  ]
+}
