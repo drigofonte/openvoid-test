@@ -1,0 +1,11 @@
+[
+  {
+    "id": "3c291877-367d-43cc-8b62-f7a80ec2bf18",
+    "title": "Welcome to Notions",
+    "icon": "👋",
+    "content": "# Welcome to Notions\n\nThis is your workspace. Start writing anything here.\n\n## Getting started\n\n- Click the **+** in the sidebar to create a new page\n- Type **/** anywhere in the editor to open the command menu\n- Use **markdown** syntax as you type — it renders live\n\n## Markdown support\n\nYou can use **bold**, *italic*, `inline code`, and more.\n\n> Blockquotes look like this.\n\n```\ncode blocks too\n```\n\n---\n\nHappy writing!",
+    "createdAt": "2026-05-26T20:37:06.093Z",
+    "updatedAt": "2026-05-26T20:37:06.093Z",
+    "isShared": false
+  }
+]
